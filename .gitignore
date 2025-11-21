@@ -1,0 +1,4 @@
+node_modules/ 
+frontend/node_modules/ 
+complaints-backend/node_modules
+complaints-backend/src/.env
